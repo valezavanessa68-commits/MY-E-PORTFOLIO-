@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Running Dog Animation</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .scene {
+            width: min(100vw, 177.78vh);
+            aspect-ratio: 16 / 9;
+            position: relative;
+            overflow: hidden;
+
+            background-image: url("city.jpg");
+            background-repeat: no-repeat;
+            background-size: 100% 100%;
+            background-position: center;
+        }
+
+        marquee {
+            position: absolute;
+            top: 56%;
+            left: 0;
+            width: 100%;
+            height: 180px;
+        }
+
+        img {
+            height: 150px;
+            width: auto;
+            vertical-align: bottom;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <div class="scene">
+
+        <marquee direction="right" scrollamount="5">
+            <img src="horse.gif" alt="Running Dog">
+        </marquee>
+
+    </div>
+
+</body>
+</html>

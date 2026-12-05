@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Animation</title>
+
+<style>
+
+div {
+    width: 100px;
+    height: 100px;
+    background-color: red;
+    animation-name: Halcon;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+}
+
+@keyframes Halcon {
+    0% {
+        background-color: red;
+    }
+
+    25% {
+        background-color: orange;
+    }
+
+    50% {
+        background-color: blue;
+    }
+
+    75% {
+        background-color: purple;
+    }
+
+    100% {
+        background-color: green;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>Animation</h1>
+
+<br><br><br>
+
+<div></div>
+
+<h1>Halcon</h1>
+
+<marquee>Halcon</marquee>
+
+<marquee scrollamount="10"></marquee>
+
+<marquee direction="right">
+    <h1>Halcon 2</h1>
+</marquee>
+
+<marquee direction="up">
+    <h1>Halcon 3</h1>
+</marquee>
+
+<marquee direction="down">
+    <h1>Halcon 4</h1>
+</marquee>
+
+</body>
+</html>

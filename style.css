@@ -1,0 +1,134 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial;
+    background-color: #fff5f7;
+}
+
+/* HEADER */
+header {
+    font-family: Georgia;
+    background-color: #fff5f7;
+    margin: 0;
+}
+
+header h1 {
+    background: linear-gradient(to right, #e8a6b8, #b8cdb5);
+    color: white;
+    text-align: center;
+    padding: 30px;
+    margin: 0;
+}
+
+/* NAVIGATION */
+nav {
+    background: #d9a5b5;
+    padding: 10px;
+    text-align: center;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav li {
+    position: relative;
+}
+
+nav a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 15px 20px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #526b54;
+}
+
+/* DROPDOWN */
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background: linear-gradient(#e8a6b8, #b8cdb5);
+    min-width: 160px;
+    z-index: 1;
+}
+
+.dropdown-content a {
+    padding: 12px;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+/* SIDEBAR */
+.container {
+    display: flex;
+    min-height: 500px;
+}
+
+.sidebar {
+    width: 220px;
+    padding: 20px;
+    background-color: #f5dce5;
+}
+
+.sidebar h2 {
+    text-align: center;
+    color: #526b54;
+}
+
+.sidebar button {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 5px;
+    border: none;
+    background: transparent;
+    color: #526b54;
+    text-align: left;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.sidebar button:hover {
+    background-color: #e8a6b8;
+    color: white;
+}
+
+/* MAIN CONTENT */
+.main-content {
+    flex: 1;
+    padding: 25px;
+    background-color: #fff5f7;
+}
+
+.main-content h2 {
+    color: #526b54;
+}
+
+.main-content p {
+    color: #354238;
+    line-height: 1.8;
+}
+
+/* FOOTER */
+footer {
+    background: linear-gradient(to right, #e8a6b8, #b8cdb5);
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 0;
+}
+
+footer p {
+    margin: 5px;
+    font-size: 14px;
+}

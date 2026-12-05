@@ -1,0 +1,166 @@
+<!DOCTYPE html><html lang="en">
+<head>
+    <title>E-Portfolio</title><link rel="stylesheet" href="style.css">
+
+</head><body><!-- HEADER -->
+<header>
+    <h1>Santa Domingo Integrated High School</h1>
+</header>
+
+<!-- NAVIGATION -->
+<nav>
+    <ul>
+
+        <li>
+            <a href="e-Portfolio.html" onclick="showPage('home'); return true;">Home</a>
+        </li>
+
+        <li>
+            <a href="#">Term 1</a>
+        </li>
+
+        <li class="dropdown">
+            <a href="#">Term 2</a>
+
+            <div class="dropdown-content">
+                <a href="Activity 1.html">Activity 1</a>
+                <a href="Activity 2.html">Activity 2</a>
+                <a href="Activity 3.html">Activity 3</a>
+
+<a href="Activity 3(2).html">Activity 3(2): Images</a>
+
+                <a href="Activity 4.html">Activity 4</a>
+                <a href="Activity 5.html">Activity 5</a>
+                <a href="Activity 6.html">Activity 6</a>
+                <a href="Activity 7.html">Activity 7</a>
+                <a href="Activity 8.html">Activity 8</a>
+                <a href="Activity 9.html">Activity 9</a>
+                <a href="Activity 10.html">Activity 10</a>
+                <a href="Activity 11.html">Activity 11</a>
+                <a href="performance task.html">Performance Task</a>
+            </div>
+        </li>
+
+        <li>
+            <a href="#">Term 3</a>
+        </li>
+
+        <li class="dropdown">
+            <a href="#">About</a>
+
+            <div class="dropdown-content">
+                <a href="https://www.facebook.com/profile.php?id=61596449392828" target="_blank">Facebook</a>
+                <a href="mailto:valezavanessa68@gmail.com">Email</a>
+            </div>
+        </li>
+
+    </ul>
+</nav>
+
+<!-- SIDEBAR AND MAIN CONTENT -->
+<div class="container">
+
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+
+        <h2>CONTENTS</h2>
+
+        <button onclick="showPage('mission')">Mission</button>
+
+        <button onclick="showPage('vision')">Vision</button>
+
+        <button onclick="showPage('values')">Core Values</button>
+
+        <button onclick="showPage('philosophy')">Philosophy</button>
+
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <div class="main-content" id="main">
+
+        <h2>Welcome to Santa Domingo Integrated High School!</h2>
+
+        <p>
+            Welcome to my E-Portfolio!
+        </p>
+
+    </div>
+
+</div>
+
+<!-- FOOTER -->
+<footer>
+
+    <p>&copy; 2026 Santa Domingo Integrated High School</p>
+
+    <p>E-Portfolio | Grade 10</p>
+
+</footer>
+<script>
+var pages = {
+
+home: `
+    <h2>Welcome to Santa Domingo Integrated High School!</h2>
+
+    <p>
+        Welcome to my E-Portfolio!
+    </p>   
+`,
+
+mission: `
+    <h2>MISSION</h2>
+
+    <p>
+        To protect and promote the right of every Filipino to quality,
+        equitable, culture-based, and complete basic education where:
+    </p>
+
+    <ul>
+        <li>Students learn in a child-friendly, gender-sensitive, safe, and motivating environment.</li>
+        <li>Teachers facilitate learning and constantly nurture every learner.</li>
+        <li>Administrators and staff ensure an enabling and supportive environment for effective learning.</li>
+        <li>Family, community, and stakeholders share responsibility for developing lifelong learners.</li>
+    </ul>
+`,
+
+vision: `
+    <h2>VISION</h2>
+
+    <p>
+        We dream of Filipinos who passionately love their country and whose values and competencies enable them to realize their full potential and contribute meaningfully to building the nation.
+    </p>
+
+    <p>
+        As a learner-centered public institution, the Department of Education continuously improves itself to better serve its stakeholders.
+    </p>
+`,
+
+values: `
+    <h2>CORE VALUES</h2>
+
+    <ul>
+        <li><b>Maka-Diyos</b>(God-fearing)</li>
+        <li><b>Maka-tao</b>(Humane)</li>
+        <li><b>Makakalikasan</b> (Environment-friendly)</li>
+        <li><b>Makabansa</b>(Patriotic)</li>
+    </ul>
+`,
+
+philosophy: `
+    <h2>PHILOSOPHY</h2>
+
+    <p>
+        Education is the key to developing every Filipino into a responsible, productive, and God-loving citizen, one who lives with integrity, respects others, cares for nature, and contributes to the progress of our nation.
+    </p>
+`
+
+};
+
+function showPage(page) {
+
+document.getElementById("main").innerHTML = pages[page];
+
+}
+</script>
+</body>
+</html>
